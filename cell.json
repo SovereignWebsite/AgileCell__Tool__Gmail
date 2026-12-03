@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Tool__Gmail",
+  "title": "Gmail cell",
+  "topic": "tool",
+  "name": "gmail",
+  "address": "https://gmail.tool.cells.sovereignweb.site",
+  "description": "The Agile Cell for the Sovereign Website Gmail tool, on account 4: its record. Its product is gmail.google.tool.sovereignweb.site.",
+  "lead": "cl-4.gmail@dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
